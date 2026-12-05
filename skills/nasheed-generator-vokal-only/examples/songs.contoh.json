@@ -1,0 +1,14 @@
+{
+  "_readme": "Contoh fiktif. Salin jadi songs.json, ganti dengan lirik orisinalmu sendiri (maks 4096 karakter/lagu, durasi 60-180 detik per generate).",
+  "songs": [
+    {
+      "slug": "lagu-contoh",
+      "title": "Lagu Contoh",
+      "lyrics": "[verse]\nBaris pertama lirik contoh ini\nBaris kedua yang mengalir pelan\n[chorus]\nReff contoh yang mudah diingat\nDinyanyikan lembut tanpa musik",
+      "vocal_language": "id",
+      "duration": 120,
+      "seed": 12345,
+      "caption": "warm gentle male vocal, soft and heartfelt, slow and calm, clear pronunciation, pure vocals only, no instruments, no music"
+    }
+  ]
+}

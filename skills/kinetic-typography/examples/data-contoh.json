@@ -1,0 +1,66 @@
+{
+  "slug": "lagu-contoh",
+  "title": "Lagu Contoh",
+  "fileName": "lagu-contoh.ts",
+  "audio": "audio/lagu-contoh.mp3",
+  "audioStart": 0.55,
+  "fadeStart": 28,
+  "fadeEnd": 30,
+  "duration": 30,
+  "revealStart": 26,
+  "firstWordStart": 0.55,
+  "lastWordEnd": 27,
+  "lines": [
+    {
+      "kind": "comment",
+      "tokens": [
+        {
+          "text": "// lagu-contoh — nasheed vokal saja",
+          "cls": "comment"
+        }
+      ],
+      "words": [],
+      "start": 0,
+      "end": 0.5,
+      "section": "intro",
+      "scale": 1
+    },
+    {
+      "kind": "code",
+      "prefix": [
+        {
+          "text": "sing(",
+          "cls": "funcname"
+        }
+      ],
+      "words": [
+        {
+          "text": "baris",
+          "start": 0.55,
+          "end": 1.1
+        },
+        {
+          "text": "pertama",
+          "start": 1.15,
+          "end": 1.9
+        },
+        {
+          "text": "contoh",
+          "start": 1.95,
+          "end": 2.6
+        }
+      ],
+      "suffix": [
+        {
+          "text": ")",
+          "cls": "punct"
+        }
+      ],
+      "start": 0.55,
+      "end": 2.6,
+      "section": "verse",
+      "scale": 1
+    }
+  ],
+  "popups": []
+}
